@@ -8,7 +8,7 @@ Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky,
 
 ## ⬇️ Stažení
 
-**[Stáhnout nejnovější APK](https://github.com/ItzStepix/geolingo-apk/releases/latest)** (Android 7.0 a novější)
+**[Stáhnout nejnovější APK](https://github.com/ItzStepix/geoma-apk/releases/latest)** (Android 7.0 a novější)
 
 1. Na telefonu stáhni `geoma.apk`.
 2. Otevři ho. Když se Android zeptá, povol *Instalace neznámých aplikací*.
