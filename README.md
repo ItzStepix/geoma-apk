@@ -1,10 +1,11 @@
 # 🌍 Geoma – zeměpis do kapsy (Android)
 
-Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky, moře, hory nebo měny. V angličtině, češtině a španělštině.
+Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, skládačky a mapa celého světa. V češtině, angličtině a španělštině.
 
-| Mapa | Realistická mapa | Info o státu | Explore | Česky |
-|---|---|---|---|---|
-| ![](docs/mapa.png) | ![](docs/realisticka.png) | ![](docs/info.png) | ![](docs/explore.png) | ![](docs/cesky.png) |
+| | | | |
+|---|---|---|---|
+| ![](docs/screen1.png) | ![](docs/screen2.png) | ![](docs/screen3.png) | ![](docs/screen4.png) |
+| ![](docs/screen5.png) | ![](docs/screen6.png) | ![](docs/screen7.png) | ![](docs/screen8.png) |
 
 ## ⬇️ Stažení
 
@@ -12,15 +13,21 @@ Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky,
 
 1. Na telefonu stáhni `geoma.apk`.
 2. Otevři ho. Když se Android zeptá, povol *Instalace neznámých aplikací*.
-3. Hotovo, appka funguje i bez internetu (jen Google Maps potřebují internet).
+3. Hotovo. Appka funguje i bez internetu (jen Google Maps a hra přes Wi-Fi potřebují síť).
 
 ## 📱 Co v ní je
 
-- 🗺️ **Mapa** – posouvej a přibližuj svět, uprostřed se ukáže název státu. Přepínač vrstev zapne **realistickou mapu** (satelitní fotka Země). Tlačítko 🛰️ otevře Google Maps.
-- 📖 **Státy** – všech 197 států s hledáním. U každého hlavní město, obyvatelé, rozloha, jazyk, pozdrav, 3 největší města podle obyvatel i podle rozlohy, nejvyšší hora, měna, časové pásmo, na které straně se jezdí, předvolba, koncovka webu, rekordy, jídlo, památky a sousedé.
-- 🧭 **Explore** – hlavní města, největší města, jazyky, měny, časová pásma, předvolby, koncovky webů, světové rekordy, hory, pohoří, sopky, oceány, moře, řeky, jezera, vodopády, kontinenty, ostrovy, poloostrovy a pouště. Každá položka má svoje info a státy, kterých se týká.
-- 🔎 **Rejstřík** – státy, hlavní města, kontinenty a oceány od A do Z s hledáním.
-- ⚙️ **Nastavení** – jazyk: English, Čeština, Español.
+- 🎓 **Kvízy** – cesta krátkých lekcí: vlajky, tvary států, hlavní města a mapa. 30 sekcí od Základů až po Profesora.
+- 🏳️ **Kurzy** – začni u sebe doma: Česko, USA nebo Španělsko a jejich sousedé. Každý kurz má vlastní postup.
+- 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří.
+- 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
+- 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
+- 🧩 **Skládačky** – za lekce padají dílky (3 denně), za hotový obrázek kostým.
+- 🐧 **Profil a avatar** – tučňák, panda nebo lvíče, barva pozadí a kostýmy.
+- ⭐ **Úrovně** – od Kapky až po Hvězdu (úroveň 1000).
+- 💎 **Gemy** – za každou celou dohranou cestu jeden. Pak začíná nové kolo a dohrané kolo si můžeš kdykoli prohlédnout.
+- 🗺️ **Mapa** – barevná, satelitní i vlajková mapa světa; klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem.
+- 🧭 **Objevuj** – všech 197 států a témata: hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
 
 ## 📚 Zdroje
 
