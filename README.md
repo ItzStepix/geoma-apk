@@ -22,10 +22,12 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, skládačky a 
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří.
 - 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
-- 🧩 **Skládačky** – za lekce padají dílky (3 denně), za hotový obrázek kostým.
+- 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu, ale nikdy celou odpověď.
+- ⚡ **XP a obchod** – za každou lekci 10 XP; v obchodě koupíš balíček dílků: 1 za 400 XP nebo 4 za 1 400 XP (ušetříš 12,5 %).
+- 🧩 **Skládačky** – za lekce padají dílky (3 denně), za hotový obrázek kostým. Astronaut a Vulkanolog jsou legendární: jejich dílky padají méně často.
 - 🐧 **Profil a avatar** – tučňák, panda nebo lvíče, barva pozadí a kostýmy.
 - ⭐ **Úrovně** – od Kapky až po Hvězdu (úroveň 1000).
-- 💎 **Gemy** – za každou celou dohranou cestu jeden. Pak začíná nové kolo a dohrané kolo si můžeš kdykoli prohlédnout.
+- 🔁 **Nová kola** – po dohrání celé cesty začíná nové kolo a dohrané kolo si můžeš kdykoli prohlédnout.
 - 🗺️ **Mapa** – barevná, satelitní i vlajková mapa světa; klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem.
 - 🧭 **Objevuj** – všech 197 států a témata: hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
 
