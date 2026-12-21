@@ -22,7 +22,8 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, skládačky a 
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří.
 - 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
-- 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu, ale nikdy celou odpověď.
+- 🐧 **Geo tě provede** – při prvním spuštění tě přivítá, pomůže s profilem a dá ti 50 XP na začátek.
+- 💡 **Nápověda** – žárovka v lekci (5 XP) napoví první písmeno, vlajku nebo tvar státu. Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
 - ⚡ **XP a obchod** – za každou lekci 10 XP; v obchodě koupíš balíček dílků: 1 za 400 XP nebo 4 za 1 400 XP (ušetříš 12,5 %).
 - 🧩 **Skládačky** – za lekce padají dílky (3 denně), za hotový obrázek kostým. Astronaut a Vulkanolog jsou legendární: jejich dílky padají méně často.
 - 🐧 **Profil a avatar** – tučňák, panda nebo lvíče, barva pozadí a kostýmy.
