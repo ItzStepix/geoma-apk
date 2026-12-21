@@ -20,7 +20,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, skládačky a 
 - 🎓 **Kvízy** – cesta krátkých lekcí: vlajky, tvary států, hlavní města a mapa. 30 sekcí od Základů až po Profesora.
 - 🏳️ **Kurzy** – začni u sebe doma: Česko, USA nebo Španělsko a jejich sousedé. Každý kurz má vlastní postup.
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří.
-- 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
+- 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty? Najdeš ji i na cestě v každé jednotce.
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
 - 🐧 **Geo tě provede** – při prvním spuštění tě přivítá, pomůže s profilem a dá ti 50 XP na začátek.
 - 💡 **Nápověda** – žárovka v lekci (5 XP) napoví první písmeno, vlajku nebo tvar státu. Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
