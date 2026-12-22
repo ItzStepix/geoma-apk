@@ -17,18 +17,18 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, skládačky a 
 
 ## 📱 Co v ní je
 
-- 🎓 **Kvízy** – cesta krátkých lekcí: vlajky, tvary států, hlavní města a mapa. 30 sekcí od Základů až po Profesora.
-- 🏳️ **Kurzy** – začni u sebe doma: Česko, USA nebo Španělsko a jejich sousedé. Každý kurz má vlastní postup.
+- 🎡 **Kvízy** – cesta krátkých lekcí jako kolo: uprostřed vždy velká lekce s číslem, názvem a vlajkami. Vlajky, tvary států, hlavní města, mapa i počet obyvatel.
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří.
-- 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty? Najdeš ji i na cestě v každé jednotce.
+- 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
+- 👥 **Počet obyvatel** – posuň značku na čáře; trefa do 1 milionu se počítá. 3 minuty.
+- 🔍 **Najdi chybu** – na kartě státu je jeden údaj špatně: najdi ho a oprav. 3 minuty.
+- 📚 **Knihovna** – všechny hry s výběrem: všechny vlajky, nebo jen ty, které ses učil. Prezentace se otevírají postupně na cestě.
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
-- 🐧 **Geo tě provede** – při prvním spuštění tě přivítá, pomůže s profilem a dá ti 50 XP na začátek.
-- 💡 **Nápověda** – žárovka v lekci (5 XP) napoví první písmeno, vlajku nebo tvar státu. Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
-- ⚡ **XP a obchod** – za každou lekci 10 XP; v obchodě koupíš balíček dílků: 1 za 400 XP nebo 4 za 1 400 XP (ušetříš 12,5 %).
-- 🧩 **Skládačky** – za lekce padají dílky (3 denně), za hotový obrázek kostým. Astronaut a Vulkanolog jsou legendární: jejich dílky padají méně často.
-- 🐧 **Profil a avatar** – tučňák, panda nebo lvíče, barva pozadí a kostýmy.
-- ⭐ **Úrovně** – od Kapky až po Hvězdu (úroveň 1000).
-- 🔁 **Nová kola** – po dohrání celé cesty začíná nové kolo a dohrané kolo si můžeš kdykoli prohlédnout.
+- 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu (koupíš za 5 XP). Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
+- ⚡ **XP a obchod** – 10 XP za každou lekci, 50 XP na začátek; v obchodě dílky: 1 za 400 XP nebo 4 za 1 400 XP (ušetříš 12,5 %).
+- 👕 **Trička s vlajkou** – za lekce padají dílky; ze 9 dílků složíš vlajku a tvůj avatar dostane tričko s ní. 18 vlajek v akci.
+- 📖 **Album samolepek** – každá složená vlajka se nalepí do alba, 4 na stránku.
+- 🐼 **Profil a avatar** – tučňák, panda, lvíče, koala, lední medvěd nebo liška, čepice, brýle, šála a trička.
 - 🗺️ **Mapa** – barevná, satelitní i vlajková mapa světa; klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem.
 - 🧭 **Objevuj** – všech 197 států a témata: hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
 
