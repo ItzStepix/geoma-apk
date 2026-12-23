@@ -26,9 +26,11 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 📚 **Knihovna** – všechny hry s výběrem: všechny vlajky, nebo jen ty, které ses učil. Prezentace se otevírají postupně na cestě.
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
 - 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu (koupíš za 5 XP). Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
-- ⭐ **Hvězda za lekci** – plní se podle správných odpovědí; přes polovinu je plná a můžeš dál.
-- 💎 **Gemy** – za kroky s číslem 5, 10, 15… (prvních 20 dní v měsíci) nebo za XP: 1 gem za 400 XP, 4 gemy za 1 400 XP.
-- 🗓️ **3 akce každý měsíc** – Trička (5 gemů), Pozadí (3 gemy) a Samolepky (3 gemy) se 3 vlajkami měsíce. Obchod je otevřený poslední 3 dny v měsíci.
+- 🏁 **Konec lekce** – uvidíš rychlost, nové státy, správné odpovědi, XP a gem. Projdeš, když máš správně aspoň polovinu.
+- ✈️ **Streak** – každý den, kdy něco dohraješ, letadlo odletí a vrátí se s číslem o 1 vyšším. Od 1 000 dní ho vystřídá raketa.
+- 💎 **Gemy** – za první 3 nové lekce, hry nebo prezentace každý den, nebo za XP: 1 gem za 400 XP, 4 gemy za 1 400 XP.
+- ✉️ **Dopisy** – jeden za každých 20 lekcí, jeden zdarma v sobotu a v neděli a zlatý v obchodě za 10 gemů. Uvnitř jsou XP, gemy nebo dvojité XP.
+- 🎁 **Boxy měsíce** – 3 státy každý měsíc a v každém boxu tričko, pozadí a samolepka. Box stojí 85 gemů (v únoru 80) a koupíš ho poslední 3 dny v měsíci.
 - 📖 **Album samolepek** – celá sbírka 36 vlajek; samolepky si nalepíš i na profil.
 - 🐼 **Profil a avatar** – tučňák, panda, lvíče, koala, lední medvěd nebo liška; pozadí z vlajky, doplňky, trička a samolepky. Kamarádi přes Wi-Fi tvůj avatar uvidí.
 - 🗺️ **Mapa** – barevná, satelitní i vlajková mapa světa; klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem.
