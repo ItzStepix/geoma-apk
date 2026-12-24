@@ -17,7 +17,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 
 ## 📱 Co v ní je
 
-- 🎡 **Kvízy** – cesta krátkých lekcí jako kolo: uprostřed vždy velká lekce s číslem, názvem a vlajkami. Vlajky, tvary států, hlavní města, mapa i počet obyvatel.
+- 🎡 **Kvízy** – cesta krátkých lekcí jako kolo: uprostřed vždy velká lekce s číslem, názvem a vlajkami. Pozadí má barvu lekce a tlačítko info ukáže její státy. Vlajky, tvary států, hlavní města, mapa i počet obyvatel.
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří. 3 minuty.
 - 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
 - 👥 **Počet obyvatel** – posuň značku na čáře; trefa do 1 milionu se počítá. 3 minuty.
