@@ -35,6 +35,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 📖 **Album samolepek** – celá sbírka 197 vlajek podle světadílů; samolepky si nalepíš i na profil.
 - 🔔 **Připomínka** – jednou denně kolem 18:00, když jsi ještě nic nedohrál, nebo když čeká dopis či boxy měsíce. V nastavení ji vypneš.
 - 🌍 **Geo** – maskot, kterému vybereš vlajku kteréhokoliv státu. Přivítá tě, pochválí a pomůže s opravou chyb.
+- 📱 **Přenos na jiný mobil** – profil, XP, řada a všechno ostatní se přenese pomocí QR kódů, i bez internetu.
 - 🐼 **Profil a avatar** – tučňák, panda, lvíče, koala, lední medvěd nebo liška; pozadí z vlajky, doplňky, trička a samolepky. Vybereš si i pozadí celé stránky profilu. Kamarádi přes Wi-Fi tvůj avatar uvidí.
 - 🗺️ **Mapa** – barevná, satelitní i vlajková mapa světa; klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem.
 - 🧭 **Objevuj** – všech 197 států a témata: hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
