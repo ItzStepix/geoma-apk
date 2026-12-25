@@ -32,6 +32,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - ✉️ **Dopisy** – jeden za každých 20 lekcí, jeden zdarma v sobotu a v neděli a zlatý v obchodě za 10 gemů. Uvnitř jsou XP, gemy nebo dvojité XP.
 - 🎁 **Boxy měsíce** – 3 státy každý měsíc a v každém boxu tričko, pozadí a samolepka. Box stojí 90 gemů (v únoru 84) a koupíš ho poslední 3 dny v měsíci.
 - 📖 **Album samolepek** – celá sbírka 36 vlajek; samolepky si nalepíš i na profil.
+- 🔔 **Připomínka** – jednou denně kolem 18:00, když jsi ještě nic nedohrál, nebo když čeká dopis či boxy měsíce. V nastavení ji vypneš.
 - 🐼 **Profil a avatar** – tučňák, panda, lvíče, koala, lední medvěd nebo liška; pozadí z vlajky, doplňky, trička a samolepky. Vybereš si i pozadí celé stránky profilu. Kamarádi přes Wi-Fi tvůj avatar uvidí.
 - 🗺️ **Mapa** – barevná, satelitní i vlajková mapa světa; klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem.
 - 🧭 **Objevuj** – všech 197 států a témata: hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
