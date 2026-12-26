@@ -29,9 +29,9 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu (koupíš za 5 XP). Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
 - 🏁 **Konec lekce** – uvidíš rychlost, nové státy, správné odpovědi, XP a gem. Projdeš, když máš správně aspoň polovinu. XP je nejvýš 10 podle toho, kolik procent máš správně.
 - ✈️ **Streak** – každý den, kdy něco dohraješ, letadlo odletí a vrátí se s číslem o 1 vyšším. Od 1 000 dní ho vystřídá raketa.
-- 🛍️ **Obchod** – vlastní záložka dole. V Odměnách máš, co dostaneš dnes a o víkendu, gemy za XP a zlatý dopis, v Boxech boxy měsíce. XP a gemy vidíš pořád nahoře.
+- 🛍️ **Obchod** – vlastní záložka dole. V Odměnách máš, co dostaneš dnes a o víkendu, gemy za XP a dopisy, v Boxech boxy měsíce. Před každým nákupem se tě zeptá, jestli to opravdu chceš. XP a gemy vidíš pořád nahoře.
 - 💎 **Gemy** – za první 3 nové lekce, hry nebo prezentace každý den, nebo za XP: 1 gem za 400 XP, 4 gemy za 1 400 XP.
-- ✉️ **Dopisy** – jeden za každou z prvních 3 nových lekcí dne, jeden zdarma v sobotu a v neděli a zlatý v obchodě za 10 gemů. Uvnitř jsou XP, gemy nebo dvojité XP.
+- ✉️ **Dopisy** – jeden za každou z prvních 3 nových lekcí dne, jeden zdarma v sobotu a v neděli a v obchodě obyčejný za 1 gem nebo zlatý za 10 gemů. Uvnitř jsou XP, gemy nebo dvojité XP.
 - 🎁 **Boxy měsíce** – 3 státy každý měsíc a v každém boxu tričko, pozadí a samolepka. Box stojí 90 gemů (v únoru 84) a koupíš ho poslední 3 dny v měsíci.
 - 🎁 **Víkendové boxy** – každou sobotu a neděli 3 menší boxy za 3 gemy. Za rok se v nich vystřídají všechny ostatní státy.
 - 📖 **Album samolepek** – celá sbírka 197 vlajek na 12 stránkách, pro každý měsíc jedna. Co ještě nemáš, je schované pod otazníkem; samolepky si nalepíš i na profil.
