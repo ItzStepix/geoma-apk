@@ -2,10 +2,10 @@
 
 Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční akce a mapa celého světa. V češtině, angličtině a španělštině.
 
-| | | | |
-|---|---|---|---|
-| ![](docs/screen1.png) | ![](docs/screen2.png) | ![](docs/screen3.png) | ![](docs/screen4.png) |
-| ![](docs/screen5.png) | ![](docs/screen6.png) | ![](docs/screen7.png) | ![](docs/screen8.png) |
+| | | | | |
+|---|---|---|---|---|
+| ![](docs/screen1.png) | ![](docs/screen2.png) | ![](docs/screen3.png) | ![](docs/screen4.png) | ![](docs/screen5.png) |
+| ![](docs/screen6.png) | ![](docs/screen7.png) | ![](docs/screen8.png) | ![](docs/screen9.png) | ![](docs/screen10.png) |
 
 ## ⬇️ Stažení
 
