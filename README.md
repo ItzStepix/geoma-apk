@@ -24,7 +24,8 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 🔍 **Najdi chybu** – na kartě státu je jeden údaj špatně: najdi ho a oprav. 3 minuty.
 - 💰 **Obchod s měnami** – zákazníci mají na tričku vlajku a ten u pultu ji má i nad hlavou; poznej, jakou měnou platí. 3 minuty.
 - 🎮 **Hry** – všechny hry v jedné záložce: přejížděj doprava a doleva pořád dokola, nebo nech vybrat náhodu. Hraješ se všemi státy, nebo jen s těmi, které ses učil. V duelu hraješ proti Geovi, nebo proti kamarádovi.
-- 📚 **Knihovna** – otevřeš ji knížkou nahoře vedle nastavení: album samolepek, oblíbené státy (dej jim srdíčko) a prezentace, které se otevírají postupně na cestě.
+- 📚 **Knihovna** – otevřeš ji knížkou nahoře vedle nastavení: album samolepek, oblíbené státy (dej jim srdíčko), příběhy a prezentace, které se otevírají postupně na cestě.
+- 🎬 **Příběhy** – 36 dílů, ve kterých si státy povídají o památkách, jídle, hlavních městech, pozdravech, zvířatech a přírodě. Po každém příběhu i po každé prezentaci přijde 5 otázek na to, co tam zaznělo.
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti.
 - 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu (koupíš za 5 XP). Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
 - 🏁 **Konec lekce** – uvidíš rychlost, nové státy, správné odpovědi, XP a gem. Projdeš, když máš správně aspoň polovinu. XP je nejvýš 10 podle toho, kolik procent máš správně.
