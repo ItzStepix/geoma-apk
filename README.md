@@ -51,4 +51,3 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - Vlajky: [flagcdn.com](https://flagcdn.com/) (public domain)
 - Písmo Nunito (SIL Open Font License), ikony Google Material Icons (Apache 2.0)
 - Skutečná mapa se otevírá v aplikaci Google Maps. Mapová data © Google.
-- Logo Godot Engine: © 2017 Andrea Calabró, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). V intru je robot beze změny tvaru, bez šedého pozadí a s přidaným světlem.
