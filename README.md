@@ -21,7 +21,9 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří. 3 minuty. Nebo **Párty** až pro 6 kamarádů na stejné Wi-Fi: jeden hádá, pět odpovídá.
 - 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
 - 👥 **Počet obyvatel** – posuň značku na čáře; trefa do 1 milionu se počítá. 3 minuty.
-- 📐 **Rozloha** – odhadni na čáře, jak velký je stát; trefa do 20 % se počítá a hned uvidíš srovnání se svým domovem. 3 minuty.
+- 📐 **Rozloha** – odhadni na čáře, jak velký je stát; trefa do 20 % se počítá. 3 minuty.
+- 🔗 **Řetěz států** – střídáš se s Geem a každý další stát začíná posledním písmenem toho předchozího.
+- 🎭 **Impostor** – pro 3 až 10 kamarádů na stejné Wi-Fi: všichni znají stát, jen jeden ne. Pište slova do chatu a najděte ho.
 - 🔍 **Najdi chybu** – na kartě státu je jeden údaj špatně: najdi ho a oprav. 3 minuty.
 - 💰 **Obchod s měnami** – zákazníci mají na tričku vlajku a ten u pultu ji má i nad hlavou; poznej, jakou měnou platí. 3 minuty.
 - 🎮 **Hry** – všechny hry v jedné záložce: přejížděj doprava a doleva pořád dokola, nebo nech vybrat náhodu. Hraješ se všemi státy, nebo jen s těmi, které ses učil. V duelu hraješ proti Geovi, nebo proti kamarádovi.
