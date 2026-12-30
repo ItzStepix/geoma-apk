@@ -23,6 +23,9 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 👥 **Počet obyvatel** – posuň značku na čáře; trefa do 1 milionu se počítá. 3 minuty.
 - 📐 **Rozloha** – odhadni na čáře, jak velký je stát; trefa do 20 % se počítá. 3 minuty.
 - 🔗 **Řetěz států** – střídáš se s Geem a každý další stát začíná posledním písmenem toho předchozího.
+- 🏝️ **Vyjmenuj státy** – kolik států napíšeš za 3 minuty? Nejdřív je všude jen voda a každý stát se vynoří jako ostrov.
+- 🔤 **Šibenice** – hádej po písmenkách státy, hlavní města a města, než voda zaplaví ostrov.
+- 🃏 **Kartičky** – na kartě je vlajka nebo obrys a ty napíšeš, který je to stát.
 - 🎭 **Impostor** – sám se čtyřmi boty, nebo pro 3 až 5 hráčů na stejné Wi-Fi: všichni znají stát, jen jeden ne. Říkejte slova, která ke státu patří, a najděte ho.
 - 🔍 **Najdi chybu** – na kartě státu je jeden údaj špatně: najdi ho a oprav. 3 minuty.
 - 💰 **Obchod s měnami** – zákazníci mají na tričku vlajku a ten u pultu ji má i nad hlavou; poznej, jakou měnou platí. 3 minuty.
@@ -31,7 +34,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 🎬 **Příběhy** – 36 dílů, ve kterých si státy povídají o památkách, jídle, hlavních městech, pozdravech, zvířatech a přírodě. Po každém příběhu i po každé prezentaci přijde 5 otázek na to, co tam zaznělo.
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti, stačí i hotspot z mobilu. Bez Wi-Fi ti appka řekne, že se připojit nejde.
 - 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu (koupíš za 5 XP). Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
-- 🏁 **Konec lekce** – uvidíš rychlost, nové státy, správné odpovědi, XP a gem. Projdeš, když máš správně aspoň polovinu. XP je nejvýš 10 podle toho, kolik procent máš správně.
+- 🏁 **Konec lekce** – uvidíš rychlost, nové státy, správné odpovědi, XP a gem. Projdeš, když máš správně aspoň polovinu. XP je nejvýš 10 podle toho, kolik procent máš správně, a při opakování nejvýš 5.
 - ✈️ **Streak** – každý den, kdy něco dohraješ, letadlo odletí a vrátí se s číslem o 1 vyšším. Od 1 000 dní ho vystřídá raketa.
 - 🛍️ **Obchod** – vlastní záložka dole. Má pět částí: Odměny (co dostaneš dnes), Víkend (dopis zdarma a víkendové boxy), Dopisy, Gemy (za XP) a Akce (boxy měsíce). Před každým nákupem se tě zeptá, jestli to opravdu chceš. XP a gemy vidíš pořád nahoře.
 - 💎 **Gemy** – za první 3 nové lekce, hry nebo prezentace každý den, nebo za XP: 1 gem za 400 XP, 4 gemy za 1 400 XP.
