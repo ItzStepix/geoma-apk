@@ -26,6 +26,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 🏝️ **Vyjmenuj státy** – kolik států napíšeš za 3 minuty? Nejdřív je všude jen voda a každý stát se vynoří jako ostrov.
 - 🔤 **Šibenice** – hádej po písmenkách státy, hlavní města a města, než voda zaplaví ostrov. Kolik slov stihneš za 3 minuty?
 - 🃏 **Kartičky** – na kartě je vlajka nebo obrys a ty napíšeš, který je to stát.
+- 🎶 **Hudba** – každá hra má vlastní písničku podle toho, o čem je.
 - 🏃 **Útěk před Geem** – první 3D hra: tvoje zvířátko v baggy jeansech utíká přes sedm kontinentů, za ním se valí Geo a ty uhýbáš překážkám. Otázky chodí ve slow motion a nikdy nedojdou, ale první špatná odpověď je konec.
 - 🌋 **Láva** – pro tři (s kamarády na stejné Wi-Fi, nebo sám proti dvěma robotům): stojíte na věžích z cihel nad lávou, která po každé otázce stoupne. Každé písmeno napsaného státu je jedna cihla.
 - 🎭 **Impostor** – sám se čtyřmi boty, nebo pro 3 až 5 hráčů na stejné Wi-Fi: všichni znají stát, jen jeden ne. Říkejte slova, která ke státu patří, a najděte ho.
