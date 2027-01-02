@@ -1,6 +1,6 @@
 # 🌍 Geoma – zeměpis do kapsy (Android)
 
-Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční akce a mapa celého světa. V češtině, angličtině a španělštině.
+Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, akce po celý rok a mapa celého světa. V češtině, angličtině a španělštině.
 
 | | | | | |
 |---|---|---|---|---|
@@ -32,24 +32,23 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, měsíční ak
 - 🎭 **Impostor** – sám se čtyřmi boty, nebo pro 3 až 5 hráčů na stejné Wi-Fi: všichni znají stát, jen jeden ne. Říkejte slova, která ke státu patří, a najděte ho.
 - 🔍 **Najdi chybu** – na kartě státu je jeden údaj špatně: najdi ho a oprav. 3 minuty.
 - 💰 **Obchod s měnami** – zákazníci mají na tričku vlajku a ten u pultu ji má i nad hlavou; poznej, jakou měnou platí. 3 minuty.
-- 🎮 **Hry** – všechny hry v jedné záložce: přejížděj doprava a doleva pořád dokola, nebo nech vybrat náhodu. Hraješ se všemi státy, nebo jen s těmi, které ses učil. V duelu hraješ proti Geovi, nebo proti kamarádovi. Za každou hru dostaneš 0 až 5 XP, na cestě až 10 jako za lekci.
+- 🎮 **Hry** – všechny hry v jedné záložce: přejížděj doprava a doleva pořád dokola, nebo nech vybrat náhodu. Hraješ se všemi státy, nebo jen s těmi, které ses učil. V duelu hraješ proti Geovi, nebo proti kamarádovi. Před první hrou ti ruka ukáže, jak se hraje, a tlačítko s otazníkem ti to ukáže znovu. Za každou hru dostaneš 0 až 5 XP, na cestě až 10 jako za lekci.
 - 📚 **Knihovna** – otevřeš ji knížkou nahoře vedle nastavení: album samolepek, oblíbené státy (dej jim srdíčko), příběhy a prezentace, které se otevírají postupně na cestě.
 - 🎬 **Příběhy** – 36 dílů, ve kterých si státy povídají o památkách, jídle, hlavních městech, pozdravech, zvířatech a přírodě. Po každém příběhu i po každé prezentaci přijde 5 otázek na to, co tam zaznělo.
 - 🤝 **Hra přes Wi-Fi** – zahraj si s kamarády na stejné síti, stačí i hotspot z mobilu. Bez Wi-Fi ti appka řekne, že se připojit nejde.
 - 💡 **Nápověda** – žárovka v lekci napoví první písmeno, vlajku nebo tvar státu (koupíš za 5 XP). Po chybě uvidíš správnou odpověď a na konci lekce si chyby opravíš.
 - 🏁 **Konec lekce** – uvidíš rychlost, nové státy, správné odpovědi, XP a gem. Projdeš, když máš správně aspoň polovinu. XP je nejvýš 10 podle toho, kolik procent máš správně, a při opakování nejvýš 5.
 - ✈️ **Streak** – každý den, kdy něco dohraješ, letadlo odletí a vrátí se s číslem o 1 vyšším. Od 1 000 dní ho vystřídá raketa.
-- 🛍️ **Obchod** – vlastní záložka dole. Má pět částí: Odměny (co dostaneš dnes), Víkend (dopis zdarma a víkendové boxy), Dopisy, Gemy (za XP) a Akce (boxy měsíce). Před každým nákupem se tě zeptá, jestli to opravdu chceš. XP a gemy vidíš pořád nahoře.
+- 🛍️ **Obchod** – vlastní záložka dole, všechno na jedné stránce: boxy probíhající akce, dopisy a gemy za XP. Před nákupem za XP nebo gemy se tě zeptá, jestli to opravdu chceš. XP a gemy vidíš pořád nahoře.
 - 💎 **Gemy** – za první 3 nové lekce, hry nebo prezentace každý den, nebo za XP: 1 gem za 400 XP, 4 gemy za 1 400 XP.
-- ✉️ **Dopisy** – jeden za každou z prvních 3 nových lekcí dne, jeden zdarma v sobotu a v neděli a v obchodě obyčejný za 1 gem nebo zlatý za 10 gemů. Uvnitř jsou XP, gemy nebo dvojité XP.
-- 🎁 **Boxy měsíce** – 3 státy každý měsíc a v každém boxu tričko, pozadí a samolepka. Box stojí 90 gemů (v únoru 84) a koupíš ho poslední 3 dny v měsíci.
-- 🎁 **Víkendové boxy** – každou sobotu a neděli 3 menší boxy za 3 gemy. Za rok se v nich vystřídají všechny ostatní státy.
+- ✉️ **Dopisy** – jeden za každou z prvních 3 nových lekcí dne, jeden zdarma v sobotu a v neděli a v obchodě další za 1 gem. Otevřeš ho třemi klepnutími kamkoliv. Uvnitř jsou XP, gemy nebo dvojité XP.
+- 🎁 **Boxy po celý rok** – každých 5 až 6 dní začne nová akce se 3 státy a v každém boxu je tričko, pozadí a samolepka. Box stojí 5 gemů a gemy z lekcí a her se do něj dávají samy. Za rok se vystřídá všech 197 států.
 - 📖 **Album samolepek** – celá sbírka 197 vlajek na 12 stránkách, pro každý měsíc jedna. Co ještě nemáš, je schované pod otazníkem; samolepky si nalepíš i na profil.
 - 🔔 **Připomínky** – ráno, v poledne (hádanka s vlajkou), odpoledne a večer, a ještě jedna, když ti hrozí konec řady. V nastavení je vypneš.
 - 🌍 **Geo** – maskot, kterému vybereš vlajku kteréhokoliv státu. Přivítá tě, pochválí, pomůže s opravou chyb a hraje s tebou duely.
 - 📱 **Přenos na jiný mobil** – profil, XP, řada a všechno ostatní se přenese jedním QR kódem, i bez internetu. Profil je vždycky jen v jednom mobilu.
-- 🐼 **Profil a avatar** – přezdívku a avatara si vytvoříš hned na začátku, bez účtu a e-mailu. Tučňák, panda, lvíče, koala, lední medvěd nebo liška; pozadí z vlajky, doplňky, trička a samolepky. Tři nejlepší avatary si uložíš a každý rok 14.–20. prosince dostaneš výroční pozadí. Kamarádi přes Wi-Fi tvůj avatar uvidí.
-- 🧭 **Objevuj** – mapa, objevy a témata na jednom místě. Mapa světa je barevná, satelitní i vlajková: klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem. V tématech najdeš hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
+- 🐼 **Profil a avatar** – přezdívku a avatara si vytvoříš hned na začátku, bez účtu a e-mailu. Tučňák, panda, lvíče, koala, lední medvěd nebo liška; pozadí z vlajky, doplňky, trička a samolepky. Každý rok 14.–20. prosince dostaneš výroční pozadí. Kamarádi přes Wi-Fi tvůj avatar uvidí.
+- 🧭 **Objevuj** – mapa, objevy a témata na jednom místě. Mapa světa je barevná, satelitní i vlajková: přiblížíš si i Monako nebo Vatikán, klepni na stát a hned víš, co je zač. Mraky na mapě objevů mizí s každým naučeným státem. V tématech najdeš hlavní města, jazyky, měny, hory, řeky, moře, ostrovy, pouště a další.
 
 ## 📚 Zdroje
 
