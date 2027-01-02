@@ -17,7 +17,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, akce po celý 
 
 ## 📱 Co v ní je
 
-- 🎡 **Kvízy** – cesta krátkých lekcí jako kolo: uprostřed vždy velká lekce s číslem, názvem a vlajkami. Pozadí má barvu lekce a tlačítko info ukáže její státy. Vlajky, tvary států, hlavní města, mapa i počet obyvatel.
+- 🎡 **Kvízy** – cesta krátkých lekcí jako kolo: uprostřed vždy velká lekce s číslem, názvem a vlajkami. Pozadí má barvu lekce a tlačítko info ukáže její státy. Vlajky, tvary států, hlavní města, mapa i počet obyvatel. Nové státy přicházejí každých pár lekcí, dokud nepoznáš všech 197.
 - 🕵️ **Najdi cizince** – ptej se pěti postav a odhal, která sem nepatří. 3 minuty. Nebo **Párty** až pro 6 kamarádů na stejné Wi-Fi: jeden hádá, pět odpovídá.
 - 🎨 **Vybarvi vlajku** – kolik vlajek správně vybarvíš za 3 minuty?
 - 👥 **Počet obyvatel** – posuň značku na čáře; trefa do 1 milionu se počítá. 3 minuty.
@@ -44,7 +44,7 @@ Appka, ve které se naučíš zeměpis hrou: krátké lekce, hry, akce po celý 
 - ✉️ **Dopisy** – jeden za každou z prvních 3 nových lekcí dne, jeden zdarma v sobotu a v neděli a v obchodě další za 1 gem. Otevřeš ho třemi klepnutími kamkoliv. Uvnitř jsou XP, gemy nebo dvojité XP.
 - 🎁 **Boxy po celý rok** – každých 5 až 6 dní začne nová akce se 3 státy a v každém boxu je tričko, pozadí a samolepka. Box stojí 5 gemů a gemy z lekcí a her se do něj dávají samy. Za rok se vystřídá všech 197 států.
 - 📖 **Album samolepek** – celá sbírka 197 vlajek na 12 stránkách, pro každý měsíc jedna. Co ještě nemáš, je schované pod otazníkem; samolepky si nalepíš i na profil.
-- 🔔 **Připomínky** – ráno, v poledne (hádanka s vlajkou), odpoledne a večer, a ještě jedna, když ti hrozí konec řady. V nastavení je vypneš.
+- 🔔 **Připomínky** – píše ti Geo nebo tvůj vlastní avatar: dobré ráno, hádanka, nová akce, kolik gemů chybí do boxu, a ještě jedna, když ti hrozí konec řady. Nejvýš 5 denně a v nastavení je vypneš.
 - 🌍 **Geo** – maskot, kterému vybereš vlajku kteréhokoliv státu. Přivítá tě, pochválí, pomůže s opravou chyb a hraje s tebou duely.
 - 📱 **Přenos na jiný mobil** – profil, XP, řada a všechno ostatní se přenese jedním QR kódem, i bez internetu. Profil je vždycky jen v jednom mobilu.
 - 🐼 **Profil a avatar** – přezdívku a avatara si vytvoříš hned na začátku, bez účtu a e-mailu. Tučňák, panda, lvíče, koala, lední medvěd nebo liška; pozadí z vlajky, doplňky, trička a samolepky. Každý rok 14.–20. prosince dostaneš výroční pozadí. Kamarádi přes Wi-Fi tvůj avatar uvidí.
